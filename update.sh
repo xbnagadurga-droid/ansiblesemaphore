@@ -14,12 +14,12 @@ WALLPAPER_PATH="/usr/share/backgrounds/Xpressbees.jpg"
     # APT Maintenance
     # -----------------------------
     echo "Running APT maintenance..."
-    apt-mark manual hplip hplip-data printer-driver-hpcups
-    apt-get update
-    apt-get dist-upgrade -y
-    apt-get clean
-    apt-get autoclean
-    apt-get autoremove -y
+    sudo apt-mark manual hplip hplip-data printer-driver-hpcups
+    sudo apt-get update
+    sudo apt-get dist-upgrade -y
+    sudo apt-get clean
+    sudo apt-get autoclean
+    sudo apt-get autoremove -y
 
  # -----------------------------
     # Download Wallpaper
